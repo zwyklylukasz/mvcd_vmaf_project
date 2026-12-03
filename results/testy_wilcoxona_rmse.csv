@@ -1,0 +1,4 @@
+Para,Lepszy (niższy błąd),Mediana różnicy,Statystyka W,p_raw,p_holm,Istotna (alpha=0.05)
+Random Forest vs Custom Ridge (NumPy),Random Forest,-4.9039628502050645,5224.0,1.831881541616346e-158,5.495644624849038e-158,True
+Gradient Boosting vs Custom Ridge (NumPy),Gradient Boosting,-4.787011914157335,6512.0,8.000654686254633e-157,1.6001309372509266e-156,True
+Random Forest vs Gradient Boosting,Random Forest,-0.11787926849102415,206056.0,1.3142810040135055e-06,1.3142810040135055e-06,True
